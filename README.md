@@ -14,7 +14,7 @@ I'm andreche42, also known as "andre"
   ## Passions
 
 - [![Laufey](https://img.shields.io/badge/Laufey-1DB954.svg?style=flat&logo=spotify&logoColor=white)](https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO) I love listening to Laufey, my favourite album of her's is [Everything I Know About Love](https://open.spotify.com/album/777K2ytcKbDsX0AZ2y8CBS)
-- [Nintendo](nintendo-badge.svg) [Kirby](kirby-badge.svg) I love Nintendo, mainly Kirby
+- ![Nintendo](nintendo-badge.svg) ![Kirby](kirby-badge.svg) I love Nintendo, mainly Kirby
 
 ## Other
 
